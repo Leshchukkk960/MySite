@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Стаття та міні-гра</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Розгорнута стаття з HTML-елементами</h1>
+    <h2>Приклади форматування тексту</h2>
+  </header>
+  <main>
+    <section>
+      <h2>Текст та форматування</h2>
+      <p>HTML дозволяє створювати структуровані <strong>документи</strong>, де можна виділяти важливі слова <em>курсивом</em> або жирним шрифтом. Наприклад, у цьому абзаці ми показуємо, як працює <b>жирний текст</b> та <i>курсивний текст</i> одночасно.</p>
+      <p>Важливі цитати можна виділяти тегами <blockquote> або <q>. Наприклад:</p>
+      <blockquote>Навчання — це ключ до успіху в будь-якій справі.</blockquote>
+      <p>А коротка цитата: <q>Терпіння і праця все перетруть.</q></p>
+    </section>
+    <section>
+      <h2>Списки</h2>
+      <p>Нумерований список кроків до успіху:</p>
+      <ol>
+        <li>Вивчайте нові технології щодня</li>
+        <li>Практикуйте отримані знання на проектах</li>
+        <li>Аналізуйте помилки та вдосконалюйтеся</li>
+      </ol>
+      <p>Маркерований список переваг HTML:</p>
+      <ul>
+        <li>Простота у використанні</li>
+        <li>Широка підтримка браузерами</li>
+        <li>Можливість інтеграції з CSS і JavaScript</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Таблиці</h2>
+      <p>Приклад таблиці з даними студентів:</p>
+      <table border="1">
+        <tr>
+          <th>Ім'я</th>
+          <th>Вік</th>
+          <th>Місто</th>
+        </tr>
+        <tr>
+          <td>Оля</td>
+          <td>20</td>
+          <td>Київ</td>
+        </tr>
+        <tr>
+          <td>Іван</td>
+          <td>25</td>
+          <td>Львів</td>
+        </tr>
+        <tr>
+          <td>Марія</td>
+          <td>22</td>
+          <td>Одеса</td>
+        </tr>
+      </table>
+    </section>
+    <section>
+      <h2>Мультимедіа</h2>
+      <p>Зображення:</p>
+      <img src="assets/images/sample.jpg" alt="Приклад зображення" width="400">
+      <p>Відео:</p>
+      <video width="400" controls>
+        <source src="assets/video/sample.mp4" type="video/mp4">
+        Ваш браузер не підтримує відео.
+      </video>
+      <p>Аудіо:</p>
+      <audio controls>
+        <source src="assets/audio/sample.mp3" type="audio/mpeg">
+        Ваш браузер не підтримує аудіо.
+      </audio>
+      <p>Вставка сторонньої сторінки (YouTube):</p>
+      <iframe width="420" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+      title="YouTube video" allowfullscreen></iframe>
+    </section>
+    <section>
+      <h2>Міні-гра: Вгадай число</h2>
+      <p>Спробуйте вгадати число від 1 до 100, яке загадало комп'ютер:</p>
+      <input type="number" id="guessInput" min="1" max="100">
+      <button onclick="checkGuess()">Вгадати</button>
+      <p id="result"></p>
+    </section>
+  </main>
+  <footer>
+    <p> 2025 Наталя.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
